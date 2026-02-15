@@ -1,0 +1,6 @@
+api_key = 63a0111145f7d04c70d25c83083e4086
+
+https://api.themoviedb.org/3/movie/now_playing?api_key=63a0111145f7d04c70d25c83083e4086
+https://image.tmdb.org/t/p/w500/
+https://api.themoviedb.org/3/movie/{movie_id}?api_key=63a0111145f7d04c70d25c83083e4086
+https://api.themoviedb.org/3/search/movie?query=SearchMovie&api_key=63a0111145f7d04c70d25c83083e4086

@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+@theme {
+  --color-gradient: oklch(13% 0.028 261.692);
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
